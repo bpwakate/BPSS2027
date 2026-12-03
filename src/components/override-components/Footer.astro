@@ -41,7 +41,7 @@ import Ad from '@components/ad.astro';
 			font-size: var(--sl-text-sm);
 			color: var(--sl-color-gray-3);
 		}
-		.meta > :global(p:only-child) {
+		.meta >:global(p:only-child) {
 			margin-inline-start: auto;
 		}
 
@@ -62,5 +62,13 @@ import Ad from '@components/ad.astro';
 		.kudos :global(svg) {
 			color: var(--sl-color-orange);
 		}
+	}
+	/* トップページでは空の .meta とその余白を消し、広告をNEWSの直下に寄せる。
+	   sl-flex や ad.astro の指定に勝つよう、@layer の外に置く */
+	:global(.is-homepage) .meta {
+		display: none;
+	}
+	:global(.is-homepage) footer > :global(.ad) {
+		margin-top: 0;
 	}
 </style>
