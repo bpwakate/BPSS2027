@@ -9,7 +9,7 @@
   "assets": {
     "directory": "./dist",
     // Workerのルートパスを指定する。実公開まで "base_path" はコメントアウトしておく
-    "base_path": "/summer2027",
+    // "base_path": "/summer2027",
 
     // Starlight が出力する 404.html を返す
     "not_found_handling": "404-page"
