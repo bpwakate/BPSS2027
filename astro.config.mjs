@@ -17,7 +17,7 @@ export default defineConfig({
     base: '/summer2027/',
   integrations: [starlight({
         plugins: [starlightThemeRapide()],
-        title: '第67回 生物物理若手の会 夏の学校',
+        title: '第nn回 生物物理若手の会 夏の学校',
         favicon: 'favicon.png',
         customCss: [
             './src/styles/custom.css',
