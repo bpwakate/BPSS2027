@@ -12,12 +12,12 @@ const imageAttrs = {
 };
 
 //  39:5になっていない画像は、リサイズすること。でないと表示でバグる。
-import optoSigmaImage from "@assets/banner/sigmakoki.png";
-import thorlabsImage from "@assets/banner/thorlabsJapan_Banner.jpg";
-import nikonImage from "@assets/banner/Nikon_39_5.jpg";
-import tayoImage from "@assets/banner/tayo_39_5.jpg";
-import oistImage from "@assets/banner/OIST_BS_26_39_5.jpg";
-import kaseiImage from "@assets/banner/tokyoKasei_390x50_202606.gif";
+import optoSigmaImage from "@assets/banner/example.png";
+import thorlabsImage from "@assets/banner/example.png";
+import nikonImage from "@assets/banner/example.png";
+import tayoImage from "@assets/banner/example.png";
+import oistImage from "@assets/banner/example.png";
+import kaseiImage from "@assets/banner/example.png";
 ---
 <div class="ad">
   <a href="https://jp.optosigma.com/ja_jp/">
@@ -48,6 +48,22 @@ import kaseiImage from "@assets/banner/tokyoKasei_390x50_202606.gif";
     <Picture
       src={tayoImage} 
       alt="株式会社tayo" 
+      class="adImage"
+      {...imageAttrs}
+    />
+  </a>
+  <a href="https://shorturl.at/NRiKu">
+    <Picture
+      src={oistImage} 
+      alt="沖縄科学技術大学院大学（OIST）" 
+      class="adImage"
+      {...imageAttrs}
+    />
+  </a>
+  <a href="https://www.tcichemicals.com/JP/ja/product/topics/bioimaging_reagents?utm_source=bpwakate2026summer&utm_medium=banner&utm_campaign=bpwakate2026summer_banner">
+    <Picture
+      src={kaseiImage} 
+      alt="東京化成工業株式会社" 
       class="adImage"
       {...imageAttrs}
     />
